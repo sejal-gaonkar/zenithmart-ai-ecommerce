@@ -78,10 +78,6 @@ class DialogueManager:
         return None
 
     def get_small_talk_response(self, message):
-        """
-        Handle basic conversational messages without external AI.
-        """
-
         normalized = re.sub(
             r"[^\w\s]",
             "",
@@ -120,10 +116,6 @@ class DialogueManager:
         return None
 
     def get_order_response(self, order_id, purpose):
-        """
-        Retrieve an order from local simulated order records.
-        """
-
         order = get_order(order_id)
 
         if order is None:
@@ -158,7 +150,6 @@ class DialogueManager:
         user_message = user_message.strip()
         self.save_message("user", user_message)
 
-        # Handle simple conversational messages first.
         small_talk_response = self.get_small_talk_response(
             user_message
         )
@@ -167,10 +158,8 @@ class DialogueManager:
             self.save_message("assistant", small_talk_response)
             return small_talk_response
 
-        # Recognize the user's intent.
         intent = recognize_intent(user_message)
 
-        # Handle pending Order ID requests.
         if self.pending_question in (
             "order_tracking_id",
             "cancellation_order_id"
@@ -180,15 +169,12 @@ class DialogueManager:
 
             if order_id is None:
 
-                # Allow the user to change the pending request.
                 if intent == "order_cancellation":
                     self.pending_question = "cancellation_order_id"
 
                 elif intent == "order_tracking":
                     self.pending_question = "order_tracking_id"
 
-                # Reject unrelated requests without losing
-                # the pending Order ID request.
                 elif not is_in_scope(user_message, intent):
                     response = get_out_of_scope_response()
                     self.save_message("assistant", response)
@@ -202,7 +188,6 @@ class DialogueManager:
                 self.save_message("assistant", response)
                 return response
 
-            # Convert pending state into the actual purpose.
             if self.pending_question == "order_tracking_id":
                 purpose = "order_tracking"
             else:
@@ -215,7 +200,6 @@ class DialogueManager:
                 purpose
             )
 
-            # If the Order ID is invalid, allow another attempt.
             if get_order(order_id) is None:
                 self.pending_question = (
                     "order_tracking_id"
@@ -226,7 +210,6 @@ class DialogueManager:
             self.save_message("assistant", response)
             return response
 
-        # Support follow-up questions about the last checked order.
         message_lower = user_message.lower()
 
         if self.last_order_id:
@@ -258,13 +241,11 @@ class DialogueManager:
             )
         )
 
-        # Validate scope.
         if not is_in_scope(user_message, intent) and not is_why_followup:
             response = get_out_of_scope_response()
             self.save_message("assistant", response)
             return response
 
-        # Preserve previous intent for contextual Why questions.
         if not is_why_followup:
             self.last_intent = intent
 
@@ -335,10 +316,14 @@ class DialogueManager:
                 if "free" in message_lower:
                     return explain_rule("free_shipping")
 
-                amount = self.extract_amount(message)
+                # Prefer the previously stored order amount.
+                # This prevents extracting the shipping fee (₹49)
+                # from a question such as "Why is shipping ₹49?"
+                amount = self.last_shipping_amount
 
+                # Extract an amount only if no previous amount exists.
                 if amount is None:
-                    amount = self.last_shipping_amount
+                    amount = self.extract_amount(message)
 
                 if amount is not None and amount >= 499:
                     return (
@@ -527,7 +512,6 @@ class DialogueManager:
                     "order_tracking"
                 )
 
-            # Reuse the last verified order for follow-up questions.
             if self.last_order_id:
                 return self.get_order_response(
                     self.last_order_id,
