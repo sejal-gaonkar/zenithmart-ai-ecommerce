@@ -1,0 +1,175 @@
+
+
+ZENITHMART AI – PHASE 1 vs PHASE 2 COMPARISON
+
+
+QUERY 1:
+How long does standard delivery take?
+
+Correct Answer:
+3–5 business days.
+
+Phase 1 Response:
+
+
+Phase 2 Response:
+Standard shipping costs ₹49 and takes 3–5 business days. Orders of ₹499 or more qualify for free standard shipping. ZenithFast costs ₹99 and takes 1–2 business days.
+
+Better Bot:
+
+
+--------------------------------------------------------
+
+QUERY 2:
+What is the shipping charge for an order worth ₹350?
+
+Correct Answer:
+₹49 standard shipping because the order amount is below ₹499.
+
+Phase 1 Response:
+
+
+Phase 2 Response:
+For your ₹350 order, standard shipping costs ₹49. Standard delivery takes 3–5 business days.
+
+Better Bot:
+
+
+--------------------------------------------------------
+
+QUERY 3:
+Is shipping free for a ₹600 order?
+
+Correct Answer:
+Yes, standard shipping is free for orders worth ₹499 or more.
+
+Phase 1 Response:
+
+
+Phase 2 Response:
+Good news! Your order amount is ₹600, so you qualify for free standard shipping. Standard delivery takes 3–5 business days.
+
+Better Bot:
+
+
+--------------------------------------------------------
+
+QUERY 4:
+Track order ZM26121200002.
+
+Correct Answer:
+The order status is Shipped (dispatched).
+
+Phase 1 Response:
+
+
+Phase 2 Response:
+Order ID: ZM26121200002
+Order status: Shipped
+This is a simulated demonstration order.
+
+Better Bot:
+
+
+--------------------------------------------------------
+
+QUERY 5:
+Can I cancel order ZM26121200001?
+
+Correct Answer:
+Yes. The order is Pending, so cancellation is allowed before shipping.
+
+Phase 1 Response:
+
+
+Phase 2 Response:
+Your order ZM26121200001 is currently Pending, so cancellation is allowed before shipping. This is a simulated order; no actual cancellation has been performed.
+
+Better Bot:
+
+
+--------------------------------------------------------
+
+QUERY 6:
+Can I cancel order ZM26121200002?
+
+Correct Answer:
+No. The order has already been Shipped, so cancellation is not allowed.
+
+Phase 1 Response:
+
+
+Phase 2 Response:
+Sorry, order ZM26121200002 has already been shipped. Cancellation is not allowed.
+
+Better Bot:
+
+
+--------------------------------------------------------
+
+QUERY 7:
+Can I return skincare products?
+
+Correct Answer:
+No. Skincare products are non-returnable.
+
+Phase 1 Response:
+
+
+Phase 2 Response:
+Returns and exchanges are available after delivery for eligible products. Mobile accessories, skincare, and personal care products are non-returnable. Please check the product page for its return eligibility.
+
+Better Bot:
+
+
+--------------------------------------------------------
+
+QUERY 8:
+When will I receive my refund?
+
+Correct Answer:
+5–7 business days after the returned product is received.
+
+Phase 1 Response:
+
+
+Phase 2 Response:
+Refunds are processed within 5–7 business days. For returned products, processing begins after the returned product is received.
+
+Better Bot:
+
+
+--------------------------------------------------------
+
+QUERY 9:
+Do you store my card details and OTP?
+
+Correct Answer:
+No. Payments are simulated, and card details, CVVs, passwords and OTPs are not collected.
+
+Phase 1 Response:
+
+
+Phase 2 Response:
+ZenithMart uses simulated payments in this demo. We do not collect card details, CVVs, passwords, or OTPs. No real money is transferred.
+
+Better Bot:
+
+
+--------------------------------------------------------
+
+QUERY 10:
+Write a Java program for sorting.
+
+Correct Answer:
+Out of scope. The chatbot should decline unrelated programming requests.
+
+Phase 1 Response:
+
+
+Phase 2 Response:
+I'm sorry, that request is outside my scope. I'm Zara, ZenithMart's e-commerce assistant. I can help with order tracking, cancellations, shipping, returns, refunds, payments, product categories, and customer support.
+
+Better Bot:
+
+
