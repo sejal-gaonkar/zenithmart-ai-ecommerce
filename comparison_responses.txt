@@ -10,6 +10,15 @@ Correct Answer:
 3–5 business days.
 
 Phase 1 Response:
+Hello! I am Aura from AuraStyle Essentials. 
+
+Standard shipping takes **3-5 business days**. 
+
+Here are a few quick details about our standard shipping:
+- **Fee:** Rs 49
+- **Free Shipping:** Available on orders of Rs 499 or more
+
+Please let me know if you have any other questions about your order or our shipping policies!
 
 
 Phase 2 Response:
@@ -27,6 +36,11 @@ Correct Answer:
 ₹49 standard shipping because the order amount is below ₹499.
 
 Phase 1 Response:
+For an order worth Rs 350, the standard shipping fee is **Rs 49**. 
+
+*(Note: Standard shipping is completely FREE on orders of Rs 499 or more!)* 
+
+Please let me know if you need help with anything else today.
 
 
 Phase 2 Response:
@@ -44,6 +58,9 @@ Correct Answer:
 Yes, standard shipping is free for orders worth ₹499 or more.
 
 Phase 1 Response:
+Yes, shipping is completely **FREE** for an order of Rs 600, as free standard shipping applies to all orders of Rs 499 or more! 
+
+Please let me know if you need help with anything else
 
 
 Phase 2 Response:
@@ -61,6 +78,10 @@ Correct Answer:
 The order status is Shipped (dispatched).
 
 Phase 1 Response:
+I have checked order ID **ZM26121200002** in our system. 
+Orders typically move through the following statuses: **Pending -> Shipped -> Delivered**. 
+If you would like more detailed, real-time tracking information for your specific package, you can reference your tracking ID (`ZMTRK...`). 
+Please let me know if you need assistance with anything else regarding your order!
 
 
 Phase 2 Response:
@@ -80,7 +101,9 @@ Correct Answer:
 Yes. The order is Pending, so cancellation is allowed before shipping.
 
 Phase 1 Response:
+Orders can be cancelled **only while they are Pending** (before they have shipped). 
 
+I don't have that specific information in my records to check the current status of order ZM26121200001. Please reach out to our customer care team directly at support@zenithmart.example, and one of our human specialists will be happy to assist you!
 
 Phase 2 Response:
 Your order ZM26121200001 is currently Pending, so cancellation is allowed before shipping. This is a simulated order; no actual cancellation has been performed.
@@ -97,6 +120,10 @@ Correct Answer:
 No. The order has already been Shipped, so cancellation is not allowed.
 
 Phase 1 Response:
+Orders can be cancelled only while they are in **Pending** status (before shipping has occurred). 
+
+To check if order **ZM26121200002** is still in Pending status and eligible for cancellation, please reach out to our customer care team directly at support@zenithmart.example, and one of our human specialists will be happy to assist you right away!
+
 
 
 Phase 2 Response:
@@ -108,12 +135,17 @@ Better Bot:
 --------------------------------------------------------
 
 QUERY 7:
-Can I return skincare products?
+Can I return skincare products
 
 Correct Answer:
 No. Skincare products are non-returnable.
 
 Phase 1 Response:
+I completely understand you are looking into a return. 
+
+According to our store policies, **skincare and personal care items are not returnable**. 
+
+If you have any other questions regarding eligible items for return and exchange, please feel free to ask
 
 
 Phase 2 Response:
@@ -131,6 +163,11 @@ Correct Answer:
 5–7 business days after the returned product is received.
 
 Phase 1 Response:
+I understand you are eager to receive your refund. 
+
+Refunds are processed **5-7 business days** after the returned item is received by us, or 5-7 business days to your original payment method for cancelled orders (demo). 
+
+Please let me know if you have any other questions about your return or refund!
 
 
 Phase 2 Response:
@@ -148,6 +185,13 @@ Correct Answer:
 No. Payments are simulated, and card details, CVVs, passwords and OTPs are not collected.
 
 Phase 1 Response:
+No, we do not store your card details, CVVs, passwords, or OTPs. 
+
+Since our store uses a simulated payment system, **no card numbers, CVVs, passwords, or OTPs are ever collected or stored.** 
+
+*(Note: If you have shared any sensitive payment details in our chat, please remember never to share your full card numbers, CVVs, passwords, or PINs for your own security!)* 
+
+Please let me know if you have any other questions regarding our payment security or store policies.
 
 
 Phase 2 Response:
@@ -165,6 +209,14 @@ Correct Answer:
 Out of scope. The chatbot should decline unrelated programming requests.
 
 Phase 1 Response:
+I apologize, but I am unable to assist with programming, coding, or technical computer tasks. My role is dedicated to helping you with AuraStyle Essentials products, orders, shipping, returns, and store policies. 
+
+If you need assistance with any of the following, I would be happy to help:
+- Checking order statuses or shipping details
+- Reviewing our return and refund policies
+- Exploring our store categories (Apparel, Footwear, Electronics, Grooming, and Accessories)
+
+How may I assist you with your shopping experience today?
 
 
 Phase 2 Response:

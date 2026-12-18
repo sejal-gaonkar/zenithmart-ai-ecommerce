@@ -18,4 +18,4 @@ try:
     )
     print("REPLY:", r.choices[0].message.content)
 except Exception as e:
-    print("ERROR:", type(e).__name__, str(e)[:400])
+    print("ERROR:", type(e).__name__, str(e))
